@@ -1,0 +1,12 @@
+{
+  "name": "xbstack-mcp-3194-pr3258-regression",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/client": "https://pkg.pr.new/@modelcontextprotocol/client@94c0ebc",
+    "@modelcontextprotocol/server": "https://pkg.pr.new/@modelcontextprotocol/server@94c0ebc",
+    "@modelcontextprotocol/core": "https://pkg.pr.new/@modelcontextprotocol/core@94c0ebc",
+    "@modelcontextprotocol/server-legacy": "https://pkg.pr.new/@modelcontextprotocol/server-legacy@94c0ebc"
+  }
+}

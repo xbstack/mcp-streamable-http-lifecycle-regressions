@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-11T02:05:46.061Z",
+  "node": "v22.18.0",
+  "label": "released",
+  "cases": [
+    {
+      "role": "bad",
+      "firstError": "Server's protocol version is not supported: 1999-01-01",
+      "firstMs": 94,
+      "oldTransportStillSet": true,
+      "retry": "rejected",
+      "retryError": "Connection closed"
+    },
+    {
+      "role": "stubborn",
+      "firstError": "Server's protocol version is not supported: 1999-01-01",
+      "firstMs": 86,
+      "oldTransportStillSet": true,
+      "retry": "resolved",
+      "tools": {
+        "tools": []
+      },
+      "afterLateClose": {
+        "tools": []
+      },
+      "injectedLateCloseError": "Not connected"
+    }
+  ],
+  "packages": {
+    "node_modules/@modelcontextprotocol/client": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmmirror.com/@modelcontextprotocol/client/-/client-2.4.0.tgz",
+      "integrity": "sha512-LgrD2OphHuG12vfKFKz6SOnq7bKHQmhGJIAYdD+MZBn2npHEyry6uD8zvktodtl5CQM85MO0anUyD9JwmUmxww=="
+    },
+    "node_modules/@modelcontextprotocol/core": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmmirror.com/@modelcontextprotocol/core/-/core-2.4.0.tgz",
+      "integrity": "sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q=="
+    },
+    "node_modules/@modelcontextprotocol/sdk": {
+      "version": "1.32.2",
+      "resolved": "https://registry.npmmirror.com/@modelcontextprotocol/sdk/-/sdk-1.32.2.tgz",
+      "integrity": "sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw=="
+    },
+    "node_modules/@modelcontextprotocol/server": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmmirror.com/@modelcontextprotocol/server/-/server-2.4.0.tgz",
+      "integrity": "sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q=="
+    }
+  }
+}

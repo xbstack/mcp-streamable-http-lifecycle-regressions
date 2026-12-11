@@ -1,0 +1,80 @@
+{
+  "node": "v22.18.0",
+  "at": "2026-12-11T02:11:46.454Z",
+  "fixture": "actual Client SDK with deterministic in-memory gated transport; not a real subprocess",
+  "cases": {
+    "rebind": {
+      "stateBefore": {
+        "server": {
+          "name": "B",
+          "version": "0"
+        },
+        "capabilities": {
+          "tools": {}
+        },
+        "isB": true
+      },
+      "stateAfter": {
+        "server": null,
+        "capabilities": null,
+        "isB": true
+      },
+      "requestResult": {
+        "tools": [
+          {
+            "name": "stale_A",
+            "inputSchema": {
+              "type": "object"
+            }
+          }
+        ]
+      },
+      "errors": [
+        "stale A",
+        "Received a response for an unknown message ID: {\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"tools\":[{\"name\":\"live_B\",\"description\":\"fixture\",\"inputSchema\":{\"type\":\"object\"}}]}}"
+      ],
+      "originalCallbacks": [
+        {
+          "kind": "message",
+          "id": 0
+        },
+        {
+          "kind": "message",
+          "id": 2
+        },
+        {
+          "kind": "error",
+          "message": "stale A"
+        }
+      ]
+    },
+    "callbackRebind": {
+      "isB": true,
+      "server": {
+        "name": "B",
+        "version": "0"
+      },
+      "requestResult": {
+        "tools": [
+          {
+            "name": "live_B",
+            "description": "fixture",
+            "inputSchema": {
+              "type": "object"
+            }
+          }
+        ]
+      },
+      "errors": [],
+      "originalCallbacks": [
+        {
+          "kind": "message",
+          "id": 0
+        },
+        {
+          "kind": "message"
+        }
+      ]
+    }
+  }
+}

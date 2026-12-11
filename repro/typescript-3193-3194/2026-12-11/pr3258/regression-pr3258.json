@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-11T02:11:01.431Z",
+  "node": "v22.18.0",
+  "label": "pr3258",
+  "cases": [
+    {
+      "role": "bad",
+      "firstError": "Server's protocol version is not supported: 1999-01-01",
+      "firstMs": 116,
+      "oldTransportStillSet": false,
+      "retry": "resolved",
+      "tools": {
+        "tools": []
+      },
+      "afterLateClose": {
+        "tools": []
+      },
+      "injectedLateCloseTools": {
+        "tools": []
+      }
+    },
+    {
+      "role": "stubborn",
+      "firstError": "Server's protocol version is not supported: 1999-01-01",
+      "firstMs": 4110,
+      "oldTransportStillSet": true,
+      "retry": "resolved",
+      "tools": {
+        "tools": []
+      },
+      "afterLateClose": {
+        "tools": []
+      },
+      "injectedLateCloseTools": {
+        "tools": []
+      }
+    }
+  ],
+  "packages": {
+    "node_modules/@modelcontextprotocol/client": {
+      "version": "2.4.0",
+      "resolved": "https://pkg.pr.new/@modelcontextprotocol/client@94c0ebc",
+      "integrity": "sha512-YjmhT4p57yXV3OCc8BknxAdIqnIWd6As+p0K8vcbKhpgJfNiM91g6w/cYcvMNVQTRPbB8lgi5fi26CeY+6z6Gg=="
+    },
+    "node_modules/@modelcontextprotocol/core": {
+      "version": "2.4.0",
+      "resolved": "https://pkg.pr.new/@modelcontextprotocol/core@94c0ebc",
+      "integrity": "sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q=="
+    },
+    "node_modules/@modelcontextprotocol/server": {
+      "version": "2.4.0",
+      "resolved": "https://pkg.pr.new/@modelcontextprotocol/server@94c0ebc",
+      "integrity": "sha512-vHc2DlOGekn3pMHQrDzBrBu4+/zK6kb59aSHMHL0UdIw2w6pa/m8nobxwov+KIO255qREv/KwjvvdO5t9fTFzg=="
+    },
+    "node_modules/@modelcontextprotocol/server-legacy": {
+      "version": "2.4.0",
+      "resolved": "https://pkg.pr.new/@modelcontextprotocol/server-legacy@94c0ebc",
+      "integrity": "sha512-nEsBwVCBR/I+HFydAavWD93UGVOh8Piihwt91I6g1Djn2JQC9WsvcQQ5MtBYzJfRWoYhuEooFZ9spiX3TsQwXQ=="
+    }
+  }
+}
